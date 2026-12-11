@@ -77,12 +77,12 @@
     "yaml": "^2.9.0"
   },
   "optionalDependencies": {
-    "@oxc-parser/binding-darwin-arm64": "0.160.0",
-    "@oxc-parser/binding-linux-x64-gnu": "0.160.0",
-    "@oxc-resolver/binding-darwin-arm64": "11.24.2",
-    "@oxc-resolver/binding-linux-x64-gnu": "11.24.2",
-    "@rollup/rollup-darwin-arm64": "4.68.8",
-    "@rollup/rollup-linux-x64-gnu": "4.68.8"
+    "@oxc-parser/binding-darwin-arm64": "0.162.0",
+    "@oxc-parser/binding-linux-x64-gnu": "0.162.0",
+    "@oxc-resolver/binding-darwin-arm64": "11.25.0",
+    "@oxc-resolver/binding-linux-x64-gnu": "11.25.0",
+    "@rollup/rollup-darwin-arm64": "4.70.2",
+    "@rollup/rollup-linux-x64-gnu": "4.70.2"
   },
   "lint-staged": {
     "src/**/*.ts": [
