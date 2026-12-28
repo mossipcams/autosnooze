@@ -81,7 +81,7 @@
     "@oxc-parser/binding-linux-x64-gnu": "0.160.0",
     "@oxc-resolver/binding-darwin-arm64": "11.24.2",
     "@oxc-resolver/binding-linux-x64-gnu": "11.24.2",
-    "@rollup/rollup-darwin-arm64": "4.68.8",
+    "@rollup/rollup-darwin-arm64": "5.2.1",
     "@rollup/rollup-linux-x64-gnu": "4.68.8"
   },
   "lint-staged": {
